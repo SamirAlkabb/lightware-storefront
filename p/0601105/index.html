@@ -6,6 +6,7 @@
 <title>نازلة اخضر 71523 | Lightware دمشق</title>
 <meta name="description" content="نازلة اخضر 71523 — نوازل متوفرة الآن بصالة Lightware بدمشق. Pendant Light — in stock in Damascus, Syria.">
 <link rel="canonical" href="https://www.lightwaresy.com/p/0601105/">
+
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#0D0B09">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -35,9 +36,10 @@ a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 header.top{background:var(--ink);color:var(--cream);padding:14px 0}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.mark{font:600 17px/1 "Outfit",system-ui,sans-serif;letter-spacing:.34em;text-decoration:none;color:var(--cream)}
+.mark{font:600 17px/1 "Outfit",system-ui,sans-serif;letter-spacing:.34em;text-decoration:none;color:var(--cream);direction:ltr;unicode-bidi:isolate}
 .mark i{color:var(--amber);font-style:normal}
-nav.top a{color:var(--dune);text-decoration:none;font-size:14px;margin-inline-start:18px}
+nav.top{display:flex;flex-wrap:wrap;column-gap:18px;row-gap:4px}
+nav.top a{color:var(--dune);text-decoration:none;font-size:14px}
 nav.top a:hover{color:var(--cream)}
 main{padding:34px 0 56px}
 .crumb{font-size:13px;color:var(--sand);margin:0 0 18px}
@@ -54,8 +56,8 @@ h2{font-size:20px;margin:34px 0 14px;font-weight:600}
 dl.spec{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:20px 0 0;font-size:15px}
 dl.spec dt{color:var(--sand)}
 dl.spec dd{margin:0;font-weight:500}
-.cta{display:inline-block;background:var(--amber);color:#20160A;font-weight:600;
-text-decoration:none;padding:13px 22px;border-radius:10px;margin:22px 12px 0 0}
+.cta{display:inline-block;border:1px solid transparent;background:var(--amber);color:#20160A;font-weight:600;
+text-decoration:none;padding:13px 22px;border-radius:10px;margin:22px 0 0;margin-inline-end:12px}
 .cta.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:500}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:16px;margin:0;padding:0;list-style:none}
 .grid a{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);
@@ -65,19 +67,49 @@ border-radius:12px;padding:12px;height:100%}
 .grid span{display:block;font-size:12px;color:var(--sand);margin-top:3px;direction:ltr}
 .cats{display:flex;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0 0 8px}
 .cats a{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;
-padding:8px 15px;text-decoration:none;font-size:14px}
+padding:10px 15px;text-decoration:none;font-size:14px}
 .cats a:hover{border-color:var(--amber)}
 footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 46px;color:var(--sand);font-size:14px}
-footer a{color:var(--sand)}
+footer a{color:var(--sand);white-space:nowrap}
 .qa h3{font-size:16px;margin:20px 0 4px;font-weight:600}
 .qa p{margin:0}
 .forms{color:var(--sand);font-size:14px;margin:0 0 14px}
+.qa + .forms{margin-top:18px}
+.lang-switch{margin:20px 0 0}
+h3.shelf{font-size:17px;font-weight:600;margin:26px 0 8px}
+h3.shelf + p{margin:0 0 12px;color:var(--sand)}
+@media(min-width:760px){.grid.g4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:420px){.order .cta{display:block;text-align:center;margin-inline-end:0}}
 h3 .en{font-size:13px;font-weight:400;display:inline}
 .lines{list-style:none;padding:0;margin:0 0 8px}
 .lines li{padding:11px 0;border-bottom:1px solid var(--line)}
 .lines strong{font-weight:500;display:block}
 .lines .en{display:block;font-size:13px;margin:2px 0}
 .lines a{font-size:14px;color:var(--ink)}
+.order{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 20px 22px;margin:8px 0 6px}
+.order h2{margin-top:18px}
+.steps{margin:0;padding-inline-start:22px}
+.steps li{margin:6px 0}
+h3 a{text-decoration:none}
+h3 a:hover{color:var(--amber)}
+.provs{list-style:none;padding:0;margin:8px 0 10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.provs a{display:block;height:100%;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.provs a:hover{border-color:var(--amber)}
+.provs b{display:block;font-size:17px;font-weight:600}
+.provs span{display:block;font-size:13px;color:var(--sand);margin-top:4px;line-height:1.5}
+.tests{list-style:none;padding:0;margin:20px 0 8px;counter-reset:t;display:grid;gap:14px}
+.tests>li{counter-increment:t;position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px 18px;padding-inline-start:66px}
+.tests>li::before{content:counter(t);position:absolute;inset-inline-start:20px;top:12px;font-size:34px;font-weight:300;line-height:1;color:var(--amber)}
+.tests h2{font-size:18px;margin:0 0 6px}
+.tests p{margin:0}
+.tests .test{margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(232,135,11,.08);border-inline-start:3px solid var(--amber)}
+@media(max-width:420px){.tests>li{padding-inline-start:20px;padding-top:52px}.tests>li::before{top:14px}}
+.notall,.evidence{padding-inline-start:20px;margin:8px 0 10px}
+.notall li,.evidence li{margin:8px 0}
+.notall + .order{margin-top:28px}
+.tldr{background:#fff;border:1px solid var(--line);border-inline-start:3px solid var(--amber);border-radius:12px;padding:12px 16px;margin:10px 0 14px}
+.tldr .dated{display:block;color:var(--sand);font-size:13px;margin-top:4px}
+ol.evidence{padding-inline-start:22px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Product","@id":"https://www.lightwaresy.com/p/0601105/#product","url":"https://www.lightwaresy.com/p/0601105/","name":"نازلة اخضر 71523","alternateName":["Pendant Light","نازلة"],"sku":"0601105","image":"https://www.lightwaresy.com/i/p/0601105-pendant-light-0cb52a6c.jpg","category":"Pendants","description":"نازلة اخضر 71523 — نوازل متوفرة الآن بصالة Lightware بدمشق. Pendant Light — in stock in Damascus, Syria.","brand":{"@type":"Brand","name":"Lightware"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.lightwaresy.com/"},{"@type":"ListItem","position":2,"name":"المجموعة","item":"https://www.lightwaresy.com/catalog/"},{"@type":"ListItem","position":3,"name":"نوازل","item":"https://www.lightwaresy.com/c/pendants/"},{"@type":"ListItem","position":4,"name":"نازلة اخضر 71523","item":"https://www.lightwaresy.com/p/0601105/"}]}]}</script>
 </head>
@@ -134,7 +166,7 @@ h3 .en{font-size:13px;font-weight:400;display:inline}
 <p><strong>Lightware Syria · لايتوير</strong> — إنارة وإضاءة معمارية وأنظمة بيت ذكي · صالة العرض: الشعلان — ساحة النجمة، دمشق، سوريا · <span dir="ltr">Al-Shaalan, Al-Najmeh Square, Damascus</span><br>
 واتساب <a href="https://wa.me/963939786160" dir="ltr">+963 939 786 160</a> ·
 <a href="https://www.instagram.com/lightware_sy/" dir="ltr">Instagram: @lightware_sy</a> · <a href="https://www.facebook.com/profile.php?id=61593170576314">Facebook</a></p>
-<p>العلامات: <a href="/b/megaman/">Megaman</a> · <a href="/b/bticino/">BTicino</a> · <a href="/b/legrand/">Legrand</a> · <a href="/b/simon-urmet/">Simon Urmet</a> · <a href="/b/leds-c4/">LEDS C4</a> · <a href="/b/orvibo/">Orvibo</a></p>
-<p><a href="/">الرئيسية</a> · <a href="/catalog/">المجموعة</a> · <a href="/smartware/">Smartware — سمارتوير</a> · <a href="/b/">العلامات</a> · <a href="/about/">من نحن</a></p>
+<p>العلامات: <a href="/b/megaman/">Megaman</a>&nbsp;· <a href="/b/bticino/">BTicino</a>&nbsp;· <a href="/b/legrand/">Legrand</a>&nbsp;· <a href="/b/simon-urmet/">Simon Urmet</a>&nbsp;· <a href="/b/leds-c4/">LEDS C4</a>&nbsp;· <a href="/b/orvibo/">Orvibo</a></p>
+<p><a href="/">الرئيسية</a>&nbsp;· <a href="/catalog/">المجموعة</a>&nbsp;· <a href="/smartware/">Smartware — سمارتوير</a>&nbsp;· <a href="/b/">العلامات</a>&nbsp;· <a href="/syria/">الطلب من كل المحافظات</a>&nbsp;· <a href="/syria/lighting-store/">كيف تختار محل إنارة</a>&nbsp;· <a href="/about/">من نحن</a></p>
 </div></footer><script data-beacon>(function(){try{if(location.hostname!=='www.lightwaresy.com'||navigator.doNotTrack==='1')return;var K='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9ocHJpa2t3bnltanRjeHpveWxxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODMzNDQ5MjQsImV4cCI6MjA5ODkyMDkyNH0.0nI52H8ZV6fuj948WGk-ZLDVSgIu9y59_9R2a_jZST0',U='https://ohprikkwnymjtcxzoylq.supabase.co/rest/v1/site_events',P=location.pathname.slice(0,200),M=P.match(/^\/p\/([A-Za-z0-9._-]{1,40})\/$/),I=M?M[1]:null,R=null;try{var h=document.referrer&&new URL(document.referrer).host;if(h&&h!==location.host)R=h.slice(0,200)}catch(e){}if(!R){var u=new URLSearchParams(location.search).get('utm_source');if(u)R=('utm:'+u).slice(0,200)}var s=function(e,i){try{fetch(U,{method:'POST',keepalive:true,headers:{apikey:K,Authorization:'Bearer '+K,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({event:e,path:P,item:i,lang:'ar',ref:R})}).catch(function(){})}catch(e){}};s('view',null);if(I)s('item_view',I);document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest('a[href^="https://wa.me/"]');if(a)s('wa_click',I)},true)}catch(e){}})()</script></body>
 </html>
