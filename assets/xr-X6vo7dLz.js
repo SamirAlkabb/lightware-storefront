@@ -1,4 +1,4 @@
-import{c as Ll,d as Dl}from"./index-BZxW8wCl.js";/**
+import{c as Ll,d as Dl}from"./index-B8B62KSy.js";/**
  * @license
  * Copyright 2010-2025 Three.js Authors
  * SPDX-License-Identifier: MIT
